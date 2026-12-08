@@ -1,0 +1,6 @@
+{
+  "name": "9-cu Sinif Writing Köməkçisi",
+  "description": "9-cu sinif DİM buraxılış imtahanının ingilis dili şəkil əsaslı esse tapşırığına hazırlıq və qiymətləndirmə köməkçisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
